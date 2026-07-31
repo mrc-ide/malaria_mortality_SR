@@ -14,9 +14,12 @@ library(ggplot2)
 
 
 #read in the file
+# set working directory to be where your repository
+setwd('C:/Users/lhaile/malaria_mortality_SR') # probably where you will store your repos
 
+#setwd('J:/malaria_mortality_SR/')  #where lydia's repository is 
 
-extraction<- openxlsx::read.xlsx('J:/Data extraction LO.xlsx')
+extraction<- openxlsx::read.xlsx('raw_input_data/Data extraction LO.xlsx')
 
 # look at a few more
 extraction$Age_start # what we want to look at today
